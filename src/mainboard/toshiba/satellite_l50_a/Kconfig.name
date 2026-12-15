@@ -1,0 +1,4 @@
+## SPDX-License-Identifier: GPL-2.0-only
+
+config BOARD_TOSHIBA_SATELLITE_L50_A
+	bool "Satellite L50-A (VG10S)"

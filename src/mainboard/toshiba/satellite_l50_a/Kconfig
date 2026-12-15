@@ -1,0 +1,63 @@
+## SPDX-License-Identifier: GPL-2.0-only
+
+if BOARD_TOSHIBA_SATELLITE_L50_A
+
+config BOARD_SPECIFIC_OPTIONS
+	def_bool y
+	# Two SPI flash chips: 2 MiB (descriptor and ME) followed by 4 MiB (BIOS)
+	select BOARD_ROMSIZE_KB_6144
+	select EC_ACPI
+	select HAVE_ACPI_RESUME
+	select HAVE_ACPI_TABLES
+	select INTEL_INT15
+	select MAINBOARD_HAS_LIBGFXINIT
+	select NORTHBRIDGE_INTEL_HASWELL
+	# No Super I/O and no serial port. Console choices are USB debug
+	# (EHCI), the CBMEM console and the SPI flash console.
+	select NO_UART_ON_SUPERIO
+	# The vendor firmware runs SERIRQ in quiet mode. Continuous mode is
+	# kept until the EC keyboard interrupt is known to work in quiet mode.
+	select SERIRQ_CONTINUOUS_MODE
+	select SOUTHBRIDGE_INTEL_LYNXPOINT
+	select SYSTEM_TYPE_LAPTOP
+
+# INTEL_GMA_HAVE_VBT is not selected: no data.vbt is kept in this directory.
+# To add the VBT, enable INTEL_GMA_ADD_VBT and set INTEL_GMA_VBT_FILE to a
+# copy of the VBT read from the machine.
+
+config MAINBOARD_DIR
+	string
+	default "toshiba/satellite_l50_a"
+
+config MAINBOARD_PART_NUMBER
+	string
+	default "Satellite L50-A (VG10S)"
+
+# The BIOS region is the whole 4 MiB chip (0x200000-0x5fffff). Its first
+# 0x30000 bytes hold the EC firmware (two copies), which must stay as it is.
+# board.fmd reserves that range so that neither CBFS nor the MRC cache can
+# land on it.
+config FMDFILE
+	default "src/mainboard/\$(CONFIG_MAINBOARD_DIR)/board.fmd"
+
+config CBFS_SIZE
+	default 0x3bfe00
+
+# The NVIDIA GPU has no display outputs: panel, HDMI and VGA are on the IGD
+config ONBOARD_VGA_IS_PRIMARY
+	bool
+	default y
+
+config VGA_BIOS_ID
+	string
+	default "8086,0416"
+
+# 1: EHCI #1 (00:1d.0). Its debug port is physical USB2 port 1, one of the
+#    external USB 2.0 connectors (shows up as xHCI port 2 / "usb 1-2").
+# 2: EHCI #2 (00:1a.0) is of no use, its debug port (physical port 9) is the
+#    Bluetooth module.
+config USBDEBUG_HCD_INDEX
+	int
+	default 1
+
+endif

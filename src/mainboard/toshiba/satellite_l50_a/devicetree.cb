@@ -1,0 +1,137 @@
+chip northbridge/intel/haswell
+	# The board has an embedded controller (ACPI EC at 0x62/0x66).
+	# FIXME: only the MRC blob reads this flag and what it does with it is
+	# not known; "true" is what every other laptop with an EC uses.
+	register "ec_present" = "true"
+	# No spread spectrum clocking for the panel (as in the vendor VBT)
+	register "gfx" = "GMA_STATIC_DISPLAYS(0)"
+	# The VGA connector is driven through FDI, which needs DDI E
+	register "gpu_ddi_e_connected" = "1"
+	# Only DDI C (HDMI connector) has a hotplug line in use
+	register "gpu_dp_b_hotplug" = "0"
+	register "gpu_dp_c_hotplug" = "4"
+	register "gpu_dp_d_hotplug" = "0"
+	# eDP panel power sequence and backlight PWM frequency as in the
+	# vendor VBT (panel type 2): T3 200 ms, T8 1 ms, T9 200 ms, T10 50 ms,
+	# T12 500 ms, 200 Hz.
+	register "panel_cfg" = "{
+		.up_delay_ms		= 200,
+		.down_delay_ms		=  50,
+		.cycle_delay_ms		= 500,
+		.backlight_on_delay_ms	=   1,
+		.backlight_off_delay_ms	= 200,
+		.backlight_pwm_hz	= 200,
+	}"
+	register "spd_addresses" = "{0x50, 0, 0x52, 0}" # two SO-DIMM slots, one per channel
+	# Only read by the MRC blob. Not set by the other non-ULT Haswell laptops.
+	register "usb_xhci_on_resume" = "false"
+	chip cpu/intel/haswell
+		device cpu_cluster 0x0 on
+			ops haswell_cpu_bus_ops
+		end
+	end
+	device domain 0x0 on
+		ops haswell_pci_domain_ops
+		device pci 00.0 on # Mobile Host bridge
+			subsystemid 0x1179 0xfa40
+		end
+		# PEG root port, NVIDIA GT 740M (Optimus, no display outputs).
+		# gpio.c leaves the GPU powered off, so nothing shows up behind
+		# this port until the GPU power sequence is implemented.
+		device pci 01.0 on
+			subsystemid 0x1179 0xfa47
+		end
+		device pci 02.0 on # Internal graphics VGA controller
+			subsystemid 0x1179 0xfa47
+		end
+		device pci 03.0 on # Mini-HD audio
+			subsystemid 0x1179 0xfa49
+		end
+		chip southbridge/intel/lynxpoint # Intel 8 Series Lynx Point PCH
+			# The vendor FADT sets the docking flag, but the vendor ACPI
+			# has no dock device and the laptop has no dock connector.
+			register "docking_supported" = "0"
+			# 0x240-0x25f: EC ports 0x25c-0x25f and the vendor's debug
+			# ports 0x240-0x259
+			register "gen1_dec" = "LPC_IO(0x240, 0x20)"
+			# 0x300-0x307: infrared receiver function of the EC (vendor
+			# ACPI device ITE8708). FIXME: probably not needed.
+			register "gen2_dec" = "LPC_IO(0x300, 0x8)"
+			# GPE enables as found under Linux with the vendor ACPI:
+			# hotplug (1), software GPE (2), TCO (6), GPI1 (17), GPI3 (19)
+			# and GPI13 (29). The OS sets these again from the ACPI tables.
+			register "gpe0_en_1" = "0x200a0046"
+			# GPI1: audio related event, GPI3: optical drive attention,
+			# GPI13: EC SCI. All three are routed to SCI by the vendor.
+			# The vendor also routes GPI15 to SMI (EC SMI#); that is left
+			# out because coreboot has no handler for it.
+			register "gpi1_routing" = "2"
+			register "gpi3_routing" = "2"
+			register "gpi13_routing" = "2"
+			# Port 5 = optical drive (seen in the logs). The 2.5" HDD bay
+			# was empty when the logs were taken and the vendor firmware
+			# had switched off every port without a drive. Port 4 is the
+			# likely HDD port: the vendor tuned the PHY of ports 4 and 5
+			# only. Port 0 is kept enabled as the other candidate.
+			# FIXME: fit a drive, see which port it uses, drop the other.
+			register "sata_port_map" = "0x31"
+			device pci 14.0 on # xHCI Controller
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 16.0 on # Management Engine Interface 1
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 16.1 off # Management Engine Interface 2
+			end
+			device pci 16.2 off # Management Engine IDE-R
+			end
+			device pci 16.3 off # Management Engine KT
+			end
+			device pci 19.0 off # Intel Gigabit Ethernet (not used, LAN is on PCIe)
+			end
+			device pci 1a.0 on # USB2 EHCI #2
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1b.0 on # High Definition Audio
+				subsystemid 0x1179 0xfa49
+			end
+			# PCIe Port #1: nothing behind it. FIXME: purpose unknown.
+			# Keep it enabled: disabling it renumbers ports #3 and #4.
+			device pci 1c.0 on
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1c.1 off # PCIe Port #2
+			end
+			device pci 1c.2 on # PCIe Port #3, WLAN card slot (QCA9565)
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1c.3 on # PCIe Port #4, onboard LAN (QCA8171)
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1c.4 off # PCIe Port #5
+			end
+			device pci 1c.5 off # PCIe Port #6
+			end
+			device pci 1c.6 off # PCIe Port #7
+			end
+			device pci 1c.7 off # PCIe Port #8
+			end
+			device pci 1d.0 on # USB2 EHCI #1
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1f.0 on # LPC bridge
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1f.2 on # SATA Controller (AHCI)
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1f.3 on # SMBus
+				subsystemid 0x1179 0xfa40
+			end
+			device pci 1f.5 off # SATA Controller (Legacy)
+			end
+			device pci 1f.6 off # Thermal
+			end
+		end
+	end
+end

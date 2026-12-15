@@ -1,0 +1,22 @@
+# Never commit proprietary firmware or machine-specific blobs.
+*.bin
+*.rom
+*.fd
+*.cap
+# Vendor ACPI dumps / decompilations (proprietary, private reference only).
+*.dsl
+*.aml
+*.dat
+# Firmware descriptor / VBT / option ROMs extracted from a machine.
+descriptor*.bin
+vbt*.bin
+*.vbt
+# Identifiers and dumps that may carry serial numbers / licence keys.
+dmidecode*.txt
+MSDM
+SLIC
+*.edid
+# Build output and scratch.
+build/
+__pycache__/
+*.pyc
