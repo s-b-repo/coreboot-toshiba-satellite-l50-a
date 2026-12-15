@@ -1,0 +1,19 @@
+# Facts for the Toshiba Satellite L50-A coreboot documentation page
+
+Status: work in progress, never booted with coreboot. Do not claim anything works.
+
+- Laptop: Toshiba Satellite L50-A, mainboard name "VG10S", released 2013.
+- CPU: Intel Core i7-4700MQ (Haswell, socketed rPGA947). Chipset: Intel HM86 (Lynx Point).
+- Memory: two DDR3 SO-DIMM slots, SPD at SMBus addresses 0x50 and 0x52.
+- Graphics: Intel HD Graphics 4600 driving a 1366x768 eDP panel (AUO); NVIDIA GeForce GT 740M (Optimus, on the PEG port). Outputs: HDMI, VGA.
+- Audio: IDT 92HD99BXX HDA codec.
+- Network: Qualcomm Atheros QCA8171 gigabit Ethernet, QCA9565 Wi-Fi + Bluetooth.
+- Storage: one 2.5" SATA bay, one SATA optical drive (optical is on SATA port 5).
+- Embedded controller: at I/O ports 0x62/0x66, GPE 29, exact chip not yet identified. EC support in coreboot is not written yet.
+- Vendor firmware: Insyde-based, Toshiba version 1.70, legacy CSM and UEFI.
+- Flash: two SOIC-8 SPI chips. Chip 0 is 2 MiB and holds the Intel flash descriptor (4 KiB) and the Management Engine firmware (2044 KiB). Chip 1 is 4 MiB and is entirely the BIOS region (flash offsets 0x200000-0x5fffff).
+- The coreboot image is 6 MiB; only its last 4 MiB (the BIOS region) is written to chip 1. Chip 0 is left untouched.
+- The vendor firmware sets BIOS Lock, so internal flashing with flashrom does not work from the vendor firmware. First flash needs an external programmer (for example CH341A at 3.3 V with a SOIC-8 clip) on chip 1.
+- Always read the chip twice and compare before writing; keep the vendor backup.
+- Board directory in coreboot: src/mainboard/toshiba/satellite_l50_a. Generated with util/autoport and then corrected by hand.
+- Not yet verified: which SATA port the HDD bay uses, USB port mapping, EC/battery/hotkeys, suspend/resume, NVIDIA GPU power control, internal flashing after coreboot is installed.

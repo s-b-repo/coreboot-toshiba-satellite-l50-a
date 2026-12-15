@@ -1,0 +1,45 @@
+           CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       
+  0:         45          0          0          0          0          0          0          0  IO-APIC   2-edge      timer
+  1:          0          0          8          0          0          0          0          0  IO-APIC   1-edge      i8042
+  8:          0          0          0         45          0          0          0          0  IO-APIC   8-edge      rtc0
+  9:          0          9          0          0          0          0          0          0  IO-APIC   9-fasteoi   acpi
+ 12:          0        222          0          0          0          0          0          0  IO-APIC  12-edge      i8042
+ 18:      64666          0          0          0          0          0          0          0  IO-APIC  18-fasteoi   i801_smbus, ath9k
+ 21:        241          0          0          0          0          0          0          0  IO-APIC  21-fasteoi   ehci_hcd:usb2
+ 23:          0          0          0          0         58          0          0          0  IO-APIC  23-fasteoi   ehci_hcd:usb4
+ 24:          0          0          7          0          0          0          0          0 PCI-MSI-0000:00:01.0   0-edge      PCIe bwctrl
+ 25:          0          0          0          0          0          0          0          0 PCI-MSI-0000:00:1c.0   0-edge      PCIe bwctrl
+ 26:          0          0          0          0          1          0          0          0 PCI-MSI-0000:00:1c.2   0-edge      PCIe bwctrl
+ 27:          0          0          0          0          0          1          0          0 PCI-MSI-0000:00:1c.3   0-edge      PCIe bwctrl
+ 28:          0          0          0          0          0          0        708          0 PCI-MSI-0000:00:1f.2   0-edge      ahci[0000:00:1f.2]
+ 29:          0          0          0          0          0          0          0       1270 PCI-MSI-0000:00:14.0   0-edge      xhci_hcd
+ 30:          0          0          0          0          0         82          0          0 PCI-MSI-0000:00:02.0   0-edge      i915
+ 31:          0          0          0          0          0          0         31          0 PCI-MSI-0000:01:00.0   0-edge      nvkm
+ 32:          0          0          0          0          0          0          0         35 PCI-MSI-0000:00:16.0   0-edge      mei_me
+ 33:          0        102          0          0          0          0          0          0 PCI-MSI-0000:00:03.0   0-edge      snd_hda_intel:card0
+ 34:          0          0        262          0          0          0          0          0 PCI-MSI-0000:00:1b.0   0-edge      snd_hda_intel:card1
+ 35:          0          0          0         43          0          0          0          0 PCI-MSIX-0000:04:00.0   0-edge      enp4s0
+ 36:          0          0          0          0        541          0          0          0 PCI-MSIX-0000:04:00.0   1-edge      enp4s0-TxRx-0
+ 37:          0          0          0          0          0         59          0          0 PCI-MSIX-0000:04:00.0   2-edge      enp4s0-tx-1
+ 38:          0          0          0          0          0          0        135          0 PCI-MSIX-0000:04:00.0   3-edge      enp4s0-tx-2
+ 39:          0          0          0          0          0          0          0        195 PCI-MSIX-0000:04:00.0   4-edge      enp4s0-tx-3
+NMI:          1          1          0          0          0          0          1          0   Non-maskable interrupts
+LOC:      39423      23553       8523       5494       6163       8160       8918       6629   Local timer interrupts
+SPU:          0          0          0          0          0          0          0          0   Spurious interrupts
+PMI:          1          1          0          0          0          0          1          0   Performance monitoring interrupts
+IWI:          0         23          0          0          0         16          0          0   IRQ work interrupts
+RTR:          3          0          0          0          0          0          0          0   APIC ICR read retries
+RES:        369        295        303        293        275        311        224        277   Rescheduling interrupts
+CAL:      18570      14232      17445      15009      12814      15036      17492      17713   Function call interrupts
+TLB:        183        165        153        151        145        136        157        181   TLB shootdowns
+TRM:          0          0          0          0          0          0          0          0   Thermal event interrupts
+THR:          0          0          0          0          0          0          0          0   Threshold APIC interrupts
+DFR:          0          0          0          0          0          0          0          0   Deferred Error APIC interrupts
+MCE:          0          0          0          0          0          0          0          0   Machine check exceptions
+MCP:          2          3          3          3          3          3          3          3   Machine check polls
+ERR:          0
+MIS:          0
+PIN:          0          0          0          0          0          0          0          0   Posted-interrupt notification event
+NPI:          0          0          0          0          0          0          0          0   Nested posted-interrupt event
+PIW:          0          0          0          0          0          0          0          0   Posted-interrupt wakeup event
+PMN:          0          0          0          0          0          0          0          0   Posted MSI notification event

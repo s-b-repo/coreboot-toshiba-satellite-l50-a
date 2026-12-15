@@ -1,0 +1,88 @@
+00000000-00000fff : Reserved
+00001000-0009d7ff : System RAM
+0009d800-0009ffff : Reserved
+000a0000-000bffff : PCI Bus 0000:00
+000c0000-000cebff : Video ROM
+000cf000-000cffff : Adapter ROM
+000e0000-000fffff : Reserved
+  000d0000-000e7fff : PCI Bus 0000:00
+  000f0000-000fffff : System ROM
+00100000-bbf11fff : System RAM
+bbf12000-bbf18fff : ACPI Non-volatile Storage
+bbf19000-bc343fff : System RAM
+bc344000-bc61ffff : Reserved
+bc620000-ca3bffff : System RAM
+ca3c0000-caf32fff : Reserved
+caf33000-caf5dfff : ACPI Tables
+caf5e000-cb5eefff : ACPI Non-volatile Storage
+cb5ef000-cbffefff : Reserved
+cbfff000-cbffffff : System RAM
+cd000000-cf1fffff : Reserved
+  cd200000-cf1fffff : Graphics Stolen Memory
+cf200000-feafffff : PCI Bus 0000:00
+  cf200000-cf3fffff : PCI Bus 0000:02
+  cf400000-cf5fffff : PCI Bus 0000:02
+  d0000000-dfffffff : 0000:00:02.0
+  e0000000-f1ffffff : PCI Bus 0000:01
+    e0000000-efffffff : 0000:01:00.0
+    f0000000-f1ffffff : 0000:01:00.0
+  f6000000-f70fffff : PCI Bus 0000:01
+    f6000000-f6ffffff : 0000:01:00.0
+    f7000000-f707ffff : 0000:01:00.0
+  f7400000-f77fffff : 0000:00:02.0
+  f7800000-f78fffff : PCI Bus 0000:04
+    f7800000-f783ffff : 0000:04:00.0
+      f7800000-f783ffff : alx
+  f7900000-f79fffff : PCI Bus 0000:03
+    f7900000-f797ffff : 0000:03:00.0
+      f7900000-f797ffff : ath9k
+    f7980000-f798ffff : 0000:03:00.0
+  f7a00000-f7a0ffff : 0000:00:14.0
+    f7a00000-f7a0ffff : xhci-hcd
+  f7a10000-f7a13fff : 0000:00:1b.0
+    f7a10000-f7a13fff : ICH HD audio
+  f7a14000-f7a17fff : 0000:00:03.0
+    f7a14000-f7a17fff : ICH HD audio
+  f7a19000-f7a190ff : 0000:00:1f.3
+    f7a19000-f7a190ff : i801_smbus
+  f7a1a000-f7a1a7ff : 0000:00:1f.2
+    f7a1a000-f7a1a7ff : ahci
+  f7a1b000-f7a1b3ff : 0000:00:1d.0
+    f7a1b000-f7a1b3ff : ehci_hcd
+  f7a1c000-f7a1c3ff : 0000:00:1a.0
+    f7a1c000-f7a1c3ff : ehci_hcd
+  f7a1e000-f7a1e00f : 0000:00:16.0
+    f7a1e000-f7a1e00f : mei_me
+  f7fdf000-f7fdffff : pnp 00:07
+  f7fe0000-f7feffff : pnp 00:07
+  f8000000-fbffffff : PCI ECAM 0000 [bus 00-3f]
+    f8000000-fbffffff : Reserved
+      f8000000-fbffffff : pnp 00:07
+fec00000-fec00fff : Reserved
+  fec00000-fec003ff : IOAPIC 0
+fed00000-fed03fff : Reserved
+  fed00000-fed003ff : HPET 0
+    fed00000-fed003ff : PNP0103:00
+fed10000-fed17fff : pnp 00:07
+fed18000-fed18fff : pnp 00:07
+fed19000-fed19fff : pnp 00:07
+fed1c000-fed1ffff : Reserved
+  fed1c000-fed1ffff : pnp 00:07
+    fed1f410-fed1f414 : iTCO_wdt.1.auto
+      fed1f410-fed1f414 : iTCO_wdt.1.auto iTCO_wdt.1.auto
+    fed1f800-fed1f9ff : intel-spi
+      fed1f800-fed1f9ff : intel-spi intel-spi
+fed20000-fed3ffff : pnp 00:07
+fed45000-fed8ffff : pnp 00:07
+fed90000-fed93fff : pnp 00:07
+fee00000-fee00fff : Reserved
+  fee00000-fee00fff : pnp 00:03
+ff000000-ffffffff : Reserved
+  ff000000-ffffffff : INT0800:00
+    ff000380-ff00087f : PNP0C09:00
+100000000-32fdfffff : System RAM
+  2cf600000-2d0b03047 : Kernel code
+  2d0c00000-2d1c19fff : Kernel rodata
+  2d1e00000-2d20df9ff : Kernel data
+  2d2a96000-2d2ffffff : Kernel bss
+32fe00000-32fffffff : RAM buffer

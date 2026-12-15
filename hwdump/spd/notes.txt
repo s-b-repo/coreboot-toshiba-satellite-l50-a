@@ -1,0 +1,1 @@
+smbus adapter: /sys/bus/i2c/devices/i2c-19 (SMBus I801 adapter at 0000:00:1f.3)

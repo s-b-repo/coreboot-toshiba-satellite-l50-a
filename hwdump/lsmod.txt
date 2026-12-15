@@ -1,0 +1,118 @@
+Module                  Size  Used by
+intel_rapl_msr         20480  0
+intel_rapl_common      53248  1 intel_rapl_msr
+x86_pkg_temp_thermal    16384  0
+intel_powerclamp       20480  0
+ath9k                 221184  0
+ath9k_common           49152  1 ath9k
+coretemp               24576  0
+ath9k_hw              573440  2 ath9k_common,ath9k
+ath                    40960  3 ath9k_common,ath9k,ath9k_hw
+kvm_intel             532480  0
+mac80211             1691648  2 ath9k,ath9k_hw
+kvm                  1433600  1 kvm_intel
+snd_hda_codec_intelhdmi    28672  1
+joydev                 24576  0
+snd_hda_codec_hdmi     61440  1 snd_hda_codec_intelhdmi
+mousedev               28672  0
+snd_hda_codec_idt      69632  1
+snd_hda_codec_generic   114688  1 snd_hda_codec_idt
+cfg80211             1466368  4 ath9k_common,ath9k,ath,mac80211
+uvcvideo              180224  0
+snd_hda_intel          69632  0
+pn544_mei              12288  0
+mei_phy                20480  1 pn544_mei
+pn544                  24576  1 pn544_mei
+hci                    65536  2 mei_phy,pn544
+videobuf2_vmalloc      20480  1 uvcvideo
+snd_hda_codec         217088  5 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec_idt,snd_hda_codec_intelhdmi
+nfc                   163840  2 pn544,hci
+uvc                    12288  1 uvcvideo
+snd_hda_core          143360  6 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_codec_idt,snd_hda_codec_intelhdmi
+snd_intel_dspcfg       49152  1 snd_hda_intel
+videobuf2_memops       16384  1 videobuf2_vmalloc
+videobuf2_v4l2         40960  1 uvcvideo
+ath3k                  20480  0
+libarc4                12288  1 mac80211
+videobuf2_common       90112  4 videobuf2_vmalloc,videobuf2_v4l2,uvcvideo,videobuf2_memops
+snd_intel_sdw_acpi     16384  1 snd_intel_dspcfg
+irqbypass              16384  1 kvm
+videodev              405504  2 videobuf2_v4l2,uvcvideo
+snd_hwdep              24576  1 snd_hda_codec
+snd_pcm               217088  4 snd_hda_codec_hdmi,snd_hda_intel,snd_hda_codec,snd_hda_core
+btusb                  86016  0
+snd_timer              57344  1 snd_pcm
+mc                     86016  4 videodev,videobuf2_v4l2,uvcvideo,videobuf2_common
+snd                   159744  8 snd_hda_codec_generic,snd_hda_codec_hdmi,snd_hwdep,snd_hda_intel,snd_hda_codec,snd_timer,snd_pcm,snd_hda_codec_idt
+soundcore              16384  1 snd
+btmtk                  36864  1 btusb
+at24                   28672  0
+btrtl                  32768  1 btusb
+btbcm                  24576  1 btusb
+btintel                73728  1 btusb
+rapl                   20480  0
+mei_hdcp               28672  0
+bluetooth            1130496  7 btrtl,btmtk,btintel,btbcm,ath3k,btusb
+mei_pxp                20480  0
+toshiba_acpi          102400  0
+intel_cstate           20480  0
+intel_uncore          266240  0
+i2c_i801               36864  0
+industrialio          143360  1 toshiba_acpi
+iTCO_wdt               16384  0
+toshiba_wmi            16384  0
+pcspkr                 12288  0
+psmouse               245760  0
+mei_me                 57344  3
+toshiba_bluetooth      20480  0
+wmi_bmof               12288  0
+spi_nor               176128  0
+i2c_smbus              20480  1 i2c_i801
+i2c_mux                16384  1 i2c_i801
+intel_pmc_bxt          16384  1 iTCO_wdt
+sparse_keymap          12288  2 toshiba_acpi,toshiba_wmi
+iTCO_vendor_support    12288  1 iTCO_wdt
+intel_oc_wdt           12288  0
+mei                   208896  8 mei_hdcp,mei_pxp,mei_phy,mei_me,pn544_mei
+mtd                   106496  5 spi_nor
+rfkill                 45056  8 toshiba_acpi,nfc,ath9k,toshiba_bluetooth,bluetooth,cfg80211
+mac_hid                12288  0
+sg                     53248  0
+bpf_preload            20480  0
+overlay               245760  1
+squashfs               94208  1
+loop                   45056  2
+dm_crypt               69632  0
+dm_mod                233472  1 dm_crypt
+encrypted_keys         24576  1 dm_crypt
+trusted                45056  2 encrypted_keys,dm_crypt
+asn1_encoder           12288  1 trusted
+tee                    57344  1 trusted
+nouveau              3747840  0
+gpu_sched              69632  1 nouveau
+spi_intel_platform     12288  0
+i915                 4829184  2
+drm_gpuvm              53248  1 nouveau
+polyval_clmulni        12288  0
+spi_intel              36864  1 spi_intel_platform
+ghash_clmulni_intel    12288  0
+drm_ttm_helper         16384  1 nouveau
+drm_buddy              12288  1 i915
+aesni_intel           102400  0
+ttm                   126976  3 drm_ttm_helper,i915,nouveau
+drm_exec               12288  2 drm_gpuvm,nouveau
+sr_mod                 32768  0
+serio_raw              20480  0
+cdrom                  86016  1 sr_mod
+i2c_algo_bit           24576  2 i915,nouveau
+uas                    32768  0
+alx                    65536  0
+drm_display_helper    278528  2 i915,nouveau
+mxm_wmi                12288  1 nouveau
+usb_storage            94208  1 uas
+mdio                   12288  1 alx
+lpc_ich                28672  0
+cec                    98304  2 drm_display_helper,i915
+intel_gtt              32768  1 i915
+video                  81920  3 toshiba_acpi,i915,nouveau
+wmi                    32768  6 video,toshiba_acpi,toshiba_wmi,wmi_bmof,mxm_wmi,nouveau

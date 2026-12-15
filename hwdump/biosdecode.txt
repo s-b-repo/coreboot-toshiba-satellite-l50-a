@@ -1,0 +1,39 @@
+# biosdecode 3.7
+ACPI 2.0 present.
+	OEM Identifier: TOSASU
+	RSD Table 32-bit Address: 0xCAF3B028
+	XSD Table 64-bit Address: 0x00000000CAF3B088
+SMBIOS 2.7 present.
+	Structure Table Length: 2099 bytes
+	Structure Table Address: 0x000EC200
+	Number Of Structures: 51
+	Maximum Structure Size: 130 bytes
+PNP BIOS 1.0 present.
+	Event Notification: Not Supported
+	Real Mode 16-bit Code Address: F000:C786
+	Real Mode 16-bit Data Address: F000:0000
+	16-bit Protected Mode Code Address: 0x000FC7AE
+	16-bit Protected Mode Data Address: 0x000F0000
+PCI Interrupt Routing 1.0 present.
+	Router Device: 00:1f.0
+	Exclusive IRQs: None
+	Compatible Router: 8086:27b8
+	Device: 00:1f, on-board
+	Device: 00:1d, on-board
+	Device: 00:1a, on-board
+	Device: 00:16, on-board
+	Device: 00:1c, on-board
+	Device: 02:00, slot 33
+	Device: 03:00, slot 8
+	Device: 04:00, slot 9
+	Device: 00:01, on-board
+	Device: 01:00, slot 16
+	Device: 00:03, on-board
+	Device: 00:04, on-board
+	Device: 00:14, on-board
+	Device: 00:1b, on-board
+	Device: 00:02, on-board
+Intel Multiprocessor present.
+	Specification Revision: 1.4
+	Configuration Table Address: 0xCBADEA98
+	Mode: Virtual Wire

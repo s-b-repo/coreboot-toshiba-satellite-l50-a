@@ -1,0 +1,17 @@
+flashrom v1.8.0 (git:v1.8.0) on Linux 6.18.60-1-lts (x86_64)
+flashrom is free software, get the source code at https://flashrom.org
+
+flashrom was built with GCC 16.2.1 20260810, little endian
+Command line (3 args): flashrom -p internal -V
+Initializing internal programmer
+get_mtd_info: device_name: "intel-spi", is_writeable: 1, numeraseregions: 0, total_size: 2097152, erasesize: 4096
+Opened /dev/mtd0 successfully
+Using the Linux MTD interface, the host controller is claimed by a kernel driver.
+Chipset specific features (descriptor regions, protected ranges, write protection) are
+not available on this path. Unbind the driver to use them.
+The following protocols are supported: Programmer-specific.
+Probing for Programmer Opaque flash chip, 0 kB: Added layout entry 00000000 - 001fffff named complete flash
+Found Programmer flash chip "Opaque flash chip" (2048 kB, Programmer-specific) on internal.
+Found Programmer flash chip "Opaque flash chip" (2048 kB, Programmer-specific).
+No operations were specified.
+Runtime from programmer init to shutdown: 0min 0sec

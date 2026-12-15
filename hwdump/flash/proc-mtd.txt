@@ -1,0 +1,5 @@
+dev:    size   erasesize  name
+mtd0: 00200000 00001000 "intel-spi"
+mtd1: 00200000 00001000 "BIOS"
+mtd2: 00400000 00001000 "intel-spi-chip1"
+mtd3: 00400000 00001000 "BIOS1"

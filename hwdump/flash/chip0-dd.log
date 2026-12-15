@@ -1,0 +1,2047 @@
+dd: error reading '/dev/mtd0': Input/output error
+1+0 records in
+1+0 records out
+4096 bytes (4.1 kB, 4.0 KiB) copied, 0.000940187 s, 4.4 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+1 records in
+2+0 records out
+8192 bytes (8.2 kB, 8.0 KiB) copied, 0.000958104 s, 8.6 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+2 records in
+3+0 records out
+12288 bytes (12 kB, 12 KiB) copied, 0.000972291 s, 12.6 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+3 records in
+4+0 records out
+16384 bytes (16 kB, 16 KiB) copied, 0.000986283 s, 16.6 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+4 records in
+5+0 records out
+20480 bytes (20 kB, 20 KiB) copied, 0.000999766 s, 20.5 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+5 records in
+6+0 records out
+24576 bytes (25 kB, 24 KiB) copied, 0.00101315 s, 24.3 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+6 records in
+7+0 records out
+28672 bytes (29 kB, 28 KiB) copied, 0.0010271 s, 27.9 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+7 records in
+8+0 records out
+32768 bytes (33 kB, 32 KiB) copied, 0.00104055 s, 31.5 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+8 records in
+9+0 records out
+36864 bytes (37 kB, 36 KiB) copied, 0.00105397 s, 35.0 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+9 records in
+10+0 records out
+40960 bytes (41 kB, 40 KiB) copied, 0.00106752 s, 38.4 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+10 records in
+11+0 records out
+45056 bytes (45 kB, 44 KiB) copied, 0.00108091 s, 41.7 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+11 records in
+12+0 records out
+49152 bytes (49 kB, 48 KiB) copied, 0.00109419 s, 44.9 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+12 records in
+13+0 records out
+53248 bytes (53 kB, 52 KiB) copied, 0.00110758 s, 48.1 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+13 records in
+14+0 records out
+57344 bytes (57 kB, 56 KiB) copied, 0.00112106 s, 51.2 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+14 records in
+15+0 records out
+61440 bytes (61 kB, 60 KiB) copied, 0.00113451 s, 54.2 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+15 records in
+16+0 records out
+65536 bytes (66 kB, 64 KiB) copied, 0.00114811 s, 57.1 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+16 records in
+17+0 records out
+69632 bytes (70 kB, 68 KiB) copied, 0.00116152 s, 59.9 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+17 records in
+18+0 records out
+73728 bytes (74 kB, 72 KiB) copied, 0.00117453 s, 62.8 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+18 records in
+19+0 records out
+77824 bytes (78 kB, 76 KiB) copied, 0.00118796 s, 65.5 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+19 records in
+20+0 records out
+81920 bytes (82 kB, 80 KiB) copied, 0.00120138 s, 68.2 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+20 records in
+21+0 records out
+86016 bytes (86 kB, 84 KiB) copied, 0.0012148 s, 70.8 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+21 records in
+22+0 records out
+90112 bytes (90 kB, 88 KiB) copied, 0.00122819 s, 73.4 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+22 records in
+23+0 records out
+94208 bytes (94 kB, 92 KiB) copied, 0.00124152 s, 75.9 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+23 records in
+24+0 records out
+98304 bytes (98 kB, 96 KiB) copied, 0.00125487 s, 78.3 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+24 records in
+25+0 records out
+102400 bytes (102 kB, 100 KiB) copied, 0.00126775 s, 80.8 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+25 records in
+26+0 records out
+106496 bytes (106 kB, 104 KiB) copied, 0.00128117 s, 83.1 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+26 records in
+27+0 records out
+110592 bytes (111 kB, 108 KiB) copied, 0.00129458 s, 85.4 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+27 records in
+28+0 records out
+114688 bytes (115 kB, 112 KiB) copied, 0.00130796 s, 87.7 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+28 records in
+29+0 records out
+118784 bytes (119 kB, 116 KiB) copied, 0.00132126 s, 89.9 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+29 records in
+30+0 records out
+122880 bytes (123 kB, 120 KiB) copied, 0.00133626 s, 92.0 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+30 records in
+31+0 records out
+126976 bytes (127 kB, 124 KiB) copied, 0.00135217 s, 93.9 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+31 records in
+32+0 records out
+131072 bytes (131 kB, 128 KiB) copied, 0.00136554 s, 96.0 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+32 records in
+33+0 records out
+135168 bytes (135 kB, 132 KiB) copied, 0.0013788 s, 98.0 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+33 records in
+34+0 records out
+139264 bytes (139 kB, 136 KiB) copied, 0.00139205 s, 100 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+34 records in
+35+0 records out
+143360 bytes (143 kB, 140 KiB) copied, 0.00140612 s, 102 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+35 records in
+36+0 records out
+147456 bytes (147 kB, 144 KiB) copied, 0.00142006 s, 104 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+36 records in
+37+0 records out
+151552 bytes (152 kB, 148 KiB) copied, 0.00143394 s, 106 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+37 records in
+38+0 records out
+155648 bytes (156 kB, 152 KiB) copied, 0.00144775 s, 108 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+38 records in
+39+0 records out
+159744 bytes (160 kB, 156 KiB) copied, 0.00146165 s, 109 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+39 records in
+40+0 records out
+163840 bytes (164 kB, 160 KiB) copied, 0.00147536 s, 111 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+40 records in
+41+0 records out
+167936 bytes (168 kB, 164 KiB) copied, 0.00148907 s, 113 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+41 records in
+42+0 records out
+172032 bytes (172 kB, 168 KiB) copied, 0.00150282 s, 114 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+42 records in
+43+0 records out
+176128 bytes (176 kB, 172 KiB) copied, 0.00151635 s, 116 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+43 records in
+44+0 records out
+180224 bytes (180 kB, 176 KiB) copied, 0.00153003 s, 118 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+44 records in
+45+0 records out
+184320 bytes (184 kB, 180 KiB) copied, 0.00154374 s, 119 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+45 records in
+46+0 records out
+188416 bytes (188 kB, 184 KiB) copied, 0.00155731 s, 121 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+46 records in
+47+0 records out
+192512 bytes (193 kB, 188 KiB) copied, 0.00157114 s, 123 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+47 records in
+48+0 records out
+196608 bytes (197 kB, 192 KiB) copied, 0.00158497 s, 124 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+48 records in
+49+0 records out
+200704 bytes (201 kB, 196 KiB) copied, 0.00159874 s, 126 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+49 records in
+50+0 records out
+204800 bytes (205 kB, 200 KiB) copied, 0.00161198 s, 127 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+50 records in
+51+0 records out
+208896 bytes (209 kB, 204 KiB) copied, 0.00162579 s, 128 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+51 records in
+52+0 records out
+212992 bytes (213 kB, 208 KiB) copied, 0.00163968 s, 130 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+52 records in
+53+0 records out
+217088 bytes (217 kB, 212 KiB) copied, 0.00165345 s, 131 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+53 records in
+54+0 records out
+221184 bytes (221 kB, 216 KiB) copied, 0.00166716 s, 133 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+54 records in
+55+0 records out
+225280 bytes (225 kB, 220 KiB) copied, 0.00168094 s, 134 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+55 records in
+56+0 records out
+229376 bytes (229 kB, 224 KiB) copied, 0.0016947 s, 135 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+56 records in
+57+0 records out
+233472 bytes (233 kB, 228 KiB) copied, 0.00170848 s, 137 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+57 records in
+58+0 records out
+237568 bytes (238 kB, 232 KiB) copied, 0.00172341 s, 138 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+58 records in
+59+0 records out
+241664 bytes (242 kB, 236 KiB) copied, 0.0017373 s, 139 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+59 records in
+60+0 records out
+245760 bytes (246 kB, 240 KiB) copied, 0.00175134 s, 140 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+60 records in
+61+0 records out
+249856 bytes (250 kB, 244 KiB) copied, 0.00176699 s, 141 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+61 records in
+62+0 records out
+253952 bytes (254 kB, 248 KiB) copied, 0.00178091 s, 143 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+62 records in
+63+0 records out
+258048 bytes (258 kB, 252 KiB) copied, 0.00179477 s, 144 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+63 records in
+64+0 records out
+262144 bytes (262 kB, 256 KiB) copied, 0.00180853 s, 145 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+64 records in
+65+0 records out
+266240 bytes (266 kB, 260 KiB) copied, 0.00182431 s, 146 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+65 records in
+66+0 records out
+270336 bytes (270 kB, 264 KiB) copied, 0.00183822 s, 147 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+66 records in
+67+0 records out
+274432 bytes (274 kB, 268 KiB) copied, 0.00185205 s, 148 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+67 records in
+68+0 records out
+278528 bytes (279 kB, 272 KiB) copied, 0.00186609 s, 149 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+68 records in
+69+0 records out
+282624 bytes (283 kB, 276 KiB) copied, 0.00187989 s, 150 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+69 records in
+70+0 records out
+286720 bytes (287 kB, 280 KiB) copied, 0.00189372 s, 151 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+70 records in
+71+0 records out
+290816 bytes (291 kB, 284 KiB) copied, 0.00190758 s, 152 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+71 records in
+72+0 records out
+294912 bytes (295 kB, 288 KiB) copied, 0.00192139 s, 153 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+72 records in
+73+0 records out
+299008 bytes (299 kB, 292 KiB) copied, 0.00193514 s, 155 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+73 records in
+74+0 records out
+303104 bytes (303 kB, 296 KiB) copied, 0.00194905 s, 156 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+74 records in
+75+0 records out
+307200 bytes (307 kB, 300 KiB) copied, 0.00196279 s, 157 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+75 records in
+76+0 records out
+311296 bytes (311 kB, 304 KiB) copied, 0.00197669 s, 157 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+76 records in
+77+0 records out
+315392 bytes (315 kB, 308 KiB) copied, 0.00199045 s, 158 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+77 records in
+78+0 records out
+319488 bytes (319 kB, 312 KiB) copied, 0.00200444 s, 159 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+78 records in
+79+0 records out
+323584 bytes (324 kB, 316 KiB) copied, 0.00201831 s, 160 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+79 records in
+80+0 records out
+327680 bytes (328 kB, 320 KiB) copied, 0.00203206 s, 161 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+80 records in
+81+0 records out
+331776 bytes (332 kB, 324 KiB) copied, 0.00204574 s, 162 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+81 records in
+82+0 records out
+335872 bytes (336 kB, 328 KiB) copied, 0.00205959 s, 163 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+82 records in
+83+0 records out
+339968 bytes (340 kB, 332 KiB) copied, 0.00207334 s, 164 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+83 records in
+84+0 records out
+344064 bytes (344 kB, 336 KiB) copied, 0.00208723 s, 165 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+84 records in
+85+0 records out
+348160 bytes (348 kB, 340 KiB) copied, 0.00210098 s, 166 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+85 records in
+86+0 records out
+352256 bytes (352 kB, 344 KiB) copied, 0.00211594 s, 166 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+86 records in
+87+0 records out
+356352 bytes (356 kB, 348 KiB) copied, 0.00212983 s, 167 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+87 records in
+88+0 records out
+360448 bytes (360 kB, 352 KiB) copied, 0.00214354 s, 168 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+88 records in
+89+0 records out
+364544 bytes (365 kB, 356 KiB) copied, 0.00215753 s, 169 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+89 records in
+90+0 records out
+368640 bytes (369 kB, 360 KiB) copied, 0.00217091 s, 170 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+90 records in
+91+0 records out
+372736 bytes (373 kB, 364 KiB) copied, 0.00218697 s, 170 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+91 records in
+92+0 records out
+376832 bytes (377 kB, 368 KiB) copied, 0.00220016 s, 171 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+92 records in
+93+0 records out
+380928 bytes (381 kB, 372 KiB) copied, 0.00221381 s, 172 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+93 records in
+94+0 records out
+385024 bytes (385 kB, 376 KiB) copied, 0.00222761 s, 173 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+94 records in
+95+0 records out
+389120 bytes (389 kB, 380 KiB) copied, 0.00224133 s, 174 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+95 records in
+96+0 records out
+393216 bytes (393 kB, 384 KiB) copied, 0.00225509 s, 174 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+96 records in
+97+0 records out
+397312 bytes (397 kB, 388 KiB) copied, 0.00226886 s, 175 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+97 records in
+98+0 records out
+401408 bytes (401 kB, 392 KiB) copied, 0.00228256 s, 176 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+98 records in
+99+0 records out
+405504 bytes (406 kB, 396 KiB) copied, 0.0022964 s, 177 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+99 records in
+100+0 records out
+409600 bytes (410 kB, 400 KiB) copied, 0.00231023 s, 177 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+100 records in
+101+0 records out
+413696 bytes (414 kB, 404 KiB) copied, 0.00232412 s, 178 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+101 records in
+102+0 records out
+417792 bytes (418 kB, 408 KiB) copied, 0.0023379 s, 179 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+102 records in
+103+0 records out
+421888 bytes (422 kB, 412 KiB) copied, 0.00235176 s, 179 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+103 records in
+104+0 records out
+425984 bytes (426 kB, 416 KiB) copied, 0.00236553 s, 180 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+104 records in
+105+0 records out
+430080 bytes (430 kB, 420 KiB) copied, 0.00237927 s, 181 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+105 records in
+106+0 records out
+434176 bytes (434 kB, 424 KiB) copied, 0.00239312 s, 181 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+106 records in
+107+0 records out
+438272 bytes (438 kB, 428 KiB) copied, 0.00240682 s, 182 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+107 records in
+108+0 records out
+442368 bytes (442 kB, 432 KiB) copied, 0.00245689 s, 180 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+108 records in
+109+0 records out
+446464 bytes (446 kB, 436 KiB) copied, 0.00248579 s, 180 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+109 records in
+110+0 records out
+450560 bytes (451 kB, 440 KiB) copied, 0.00250009 s, 180 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+110 records in
+111+0 records out
+454656 bytes (455 kB, 444 KiB) copied, 0.00251409 s, 181 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+111 records in
+112+0 records out
+458752 bytes (459 kB, 448 KiB) copied, 0.00252801 s, 181 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+112 records in
+113+0 records out
+462848 bytes (463 kB, 452 KiB) copied, 0.00254182 s, 182 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+113 records in
+114+0 records out
+466944 bytes (467 kB, 456 KiB) copied, 0.00255716 s, 183 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+114 records in
+115+0 records out
+471040 bytes (471 kB, 460 KiB) copied, 0.00257126 s, 183 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+115 records in
+116+0 records out
+475136 bytes (475 kB, 464 KiB) copied, 0.00258521 s, 184 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+116 records in
+117+0 records out
+479232 bytes (479 kB, 468 KiB) copied, 0.00259934 s, 184 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+117 records in
+118+0 records out
+483328 bytes (483 kB, 472 KiB) copied, 0.00261336 s, 185 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+118 records in
+119+0 records out
+487424 bytes (487 kB, 476 KiB) copied, 0.00262738 s, 186 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+119 records in
+120+0 records out
+491520 bytes (492 kB, 480 KiB) copied, 0.00264131 s, 186 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+120 records in
+121+0 records out
+495616 bytes (496 kB, 484 KiB) copied, 0.00265795 s, 186 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+121 records in
+122+0 records out
+499712 bytes (500 kB, 488 KiB) copied, 0.00267198 s, 187 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+122 records in
+123+0 records out
+503808 bytes (504 kB, 492 KiB) copied, 0.00268597 s, 188 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+123 records in
+124+0 records out
+507904 bytes (508 kB, 496 KiB) copied, 0.00269957 s, 188 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+124 records in
+125+0 records out
+512000 bytes (512 kB, 500 KiB) copied, 0.00271354 s, 189 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+125 records in
+126+0 records out
+516096 bytes (516 kB, 504 KiB) copied, 0.00272754 s, 189 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+126 records in
+127+0 records out
+520192 bytes (520 kB, 508 KiB) copied, 0.00274166 s, 190 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+127 records in
+128+0 records out
+524288 bytes (524 kB, 512 KiB) copied, 0.00275576 s, 190 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+128 records in
+129+0 records out
+528384 bytes (528 kB, 516 KiB) copied, 0.0027708 s, 191 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+129 records in
+130+0 records out
+532480 bytes (532 kB, 520 KiB) copied, 0.00278511 s, 191 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+130 records in
+131+0 records out
+536576 bytes (537 kB, 524 KiB) copied, 0.00279906 s, 192 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+131 records in
+132+0 records out
+540672 bytes (541 kB, 528 KiB) copied, 0.00281315 s, 192 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+132 records in
+133+0 records out
+544768 bytes (545 kB, 532 KiB) copied, 0.00282715 s, 193 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+133 records in
+134+0 records out
+548864 bytes (549 kB, 536 KiB) copied, 0.0028413 s, 193 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+134 records in
+135+0 records out
+552960 bytes (553 kB, 540 KiB) copied, 0.00285489 s, 194 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+135 records in
+136+0 records out
+557056 bytes (557 kB, 544 KiB) copied, 0.00286904 s, 194 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+136 records in
+137+0 records out
+561152 bytes (561 kB, 548 KiB) copied, 0.0028831 s, 195 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+137 records in
+138+0 records out
+565248 bytes (565 kB, 552 KiB) copied, 0.00289713 s, 195 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+138 records in
+139+0 records out
+569344 bytes (569 kB, 556 KiB) copied, 0.00291101 s, 196 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+139 records in
+140+0 records out
+573440 bytes (573 kB, 560 KiB) copied, 0.00292517 s, 196 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+140 records in
+141+0 records out
+577536 bytes (578 kB, 564 KiB) copied, 0.00293943 s, 196 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+141 records in
+142+0 records out
+581632 bytes (582 kB, 568 KiB) copied, 0.0029547 s, 197 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+142 records in
+143+0 records out
+585728 bytes (586 kB, 572 KiB) copied, 0.00296867 s, 197 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+143 records in
+144+0 records out
+589824 bytes (590 kB, 576 KiB) copied, 0.00298263 s, 198 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+144 records in
+145+0 records out
+593920 bytes (594 kB, 580 KiB) copied, 0.00299665 s, 198 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+145 records in
+146+0 records out
+598016 bytes (598 kB, 584 KiB) copied, 0.00301012 s, 199 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+146 records in
+147+0 records out
+602112 bytes (602 kB, 588 KiB) copied, 0.00302418 s, 199 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+147 records in
+148+0 records out
+606208 bytes (606 kB, 592 KiB) copied, 0.0030381 s, 200 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+148 records in
+149+0 records out
+610304 bytes (610 kB, 596 KiB) copied, 0.00305224 s, 200 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+149 records in
+150+0 records out
+614400 bytes (614 kB, 600 KiB) copied, 0.0030664 s, 200 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+150 records in
+151+0 records out
+618496 bytes (618 kB, 604 KiB) copied, 0.00308272 s, 201 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+151 records in
+152+0 records out
+622592 bytes (623 kB, 608 KiB) copied, 0.00309669 s, 201 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+152 records in
+153+0 records out
+626688 bytes (627 kB, 612 KiB) copied, 0.00311056 s, 201 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+153 records in
+154+0 records out
+630784 bytes (631 kB, 616 KiB) copied, 0.00312458 s, 202 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+154 records in
+155+0 records out
+634880 bytes (635 kB, 620 KiB) copied, 0.00313869 s, 202 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+155 records in
+156+0 records out
+638976 bytes (639 kB, 624 KiB) copied, 0.00315268 s, 203 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+156 records in
+157+0 records out
+643072 bytes (643 kB, 628 KiB) copied, 0.0031666 s, 203 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+157 records in
+158+0 records out
+647168 bytes (647 kB, 632 KiB) copied, 0.0031806 s, 203 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+158 records in
+159+0 records out
+651264 bytes (651 kB, 636 KiB) copied, 0.00319439 s, 204 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+159 records in
+160+0 records out
+655360 bytes (655 kB, 640 KiB) copied, 0.00320838 s, 204 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+160 records in
+161+0 records out
+659456 bytes (659 kB, 644 KiB) copied, 0.00322234 s, 205 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+161 records in
+162+0 records out
+663552 bytes (664 kB, 648 KiB) copied, 0.00323636 s, 205 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+162 records in
+163+0 records out
+667648 bytes (668 kB, 652 KiB) copied, 0.00325032 s, 205 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+163 records in
+164+0 records out
+671744 bytes (672 kB, 656 KiB) copied, 0.00326417 s, 206 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+164 records in
+165+0 records out
+675840 bytes (676 kB, 660 KiB) copied, 0.00327818 s, 206 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+165 records in
+166+0 records out
+679936 bytes (680 kB, 664 KiB) copied, 0.00329216 s, 207 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+166 records in
+167+0 records out
+684032 bytes (684 kB, 668 KiB) copied, 0.00330609 s, 207 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+167 records in
+168+0 records out
+688128 bytes (688 kB, 672 KiB) copied, 0.00332007 s, 207 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+168 records in
+169+0 records out
+692224 bytes (692 kB, 676 KiB) copied, 0.00333406 s, 208 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+169 records in
+170+0 records out
+696320 bytes (696 kB, 680 KiB) copied, 0.00334913 s, 208 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+170 records in
+171+0 records out
+700416 bytes (700 kB, 684 KiB) copied, 0.00336313 s, 208 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+171 records in
+172+0 records out
+704512 bytes (705 kB, 688 KiB) copied, 0.00337721 s, 209 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+172 records in
+173+0 records out
+708608 bytes (709 kB, 692 KiB) copied, 0.00339116 s, 209 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+173 records in
+174+0 records out
+712704 bytes (713 kB, 696 KiB) copied, 0.0034052 s, 209 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+174 records in
+175+0 records out
+716800 bytes (717 kB, 700 KiB) copied, 0.00341921 s, 210 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+175 records in
+176+0 records out
+720896 bytes (721 kB, 704 KiB) copied, 0.00343313 s, 210 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+176 records in
+177+0 records out
+724992 bytes (725 kB, 708 KiB) copied, 0.00344726 s, 210 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+177 records in
+178+0 records out
+729088 bytes (729 kB, 712 KiB) copied, 0.00346108 s, 211 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+178 records in
+179+0 records out
+733184 bytes (733 kB, 716 KiB) copied, 0.00347511 s, 211 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+179 records in
+180+0 records out
+737280 bytes (737 kB, 720 KiB) copied, 0.00348901 s, 211 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+180 records in
+181+0 records out
+741376 bytes (741 kB, 724 KiB) copied, 0.00350517 s, 212 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+181 records in
+182+0 records out
+745472 bytes (745 kB, 728 KiB) copied, 0.00351928 s, 212 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+182 records in
+183+0 records out
+749568 bytes (750 kB, 732 KiB) copied, 0.00353323 s, 212 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+183 records in
+184+0 records out
+753664 bytes (754 kB, 736 KiB) copied, 0.00354713 s, 212 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+184 records in
+185+0 records out
+757760 bytes (758 kB, 740 KiB) copied, 0.00356103 s, 213 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+185 records in
+186+0 records out
+761856 bytes (762 kB, 744 KiB) copied, 0.00357502 s, 213 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+186 records in
+187+0 records out
+765952 bytes (766 kB, 748 KiB) copied, 0.00358902 s, 213 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+187 records in
+188+0 records out
+770048 bytes (770 kB, 752 KiB) copied, 0.00360289 s, 214 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+188 records in
+189+0 records out
+774144 bytes (774 kB, 756 KiB) copied, 0.00361698 s, 214 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+189 records in
+190+0 records out
+778240 bytes (778 kB, 760 KiB) copied, 0.00363103 s, 214 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+190 records in
+191+0 records out
+782336 bytes (782 kB, 764 KiB) copied, 0.00364499 s, 215 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+191 records in
+192+0 records out
+786432 bytes (786 kB, 768 KiB) copied, 0.00365917 s, 215 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+192 records in
+193+0 records out
+790528 bytes (791 kB, 772 KiB) copied, 0.0036777 s, 215 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+193 records in
+194+0 records out
+794624 bytes (795 kB, 776 KiB) copied, 0.00369157 s, 215 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+194 records in
+195+0 records out
+798720 bytes (799 kB, 780 KiB) copied, 0.00370564 s, 216 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+195 records in
+196+0 records out
+802816 bytes (803 kB, 784 KiB) copied, 0.00371967 s, 216 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+196 records in
+197+0 records out
+806912 bytes (807 kB, 788 KiB) copied, 0.00373366 s, 216 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+197 records in
+198+0 records out
+811008 bytes (811 kB, 792 KiB) copied, 0.00374894 s, 216 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+198 records in
+199+0 records out
+815104 bytes (815 kB, 796 KiB) copied, 0.00376305 s, 217 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+199 records in
+200+0 records out
+819200 bytes (819 kB, 800 KiB) copied, 0.00377724 s, 217 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+200 records in
+201+0 records out
+823296 bytes (823 kB, 804 KiB) copied, 0.00379121 s, 217 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+201 records in
+202+0 records out
+827392 bytes (827 kB, 808 KiB) copied, 0.00380519 s, 217 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+202 records in
+203+0 records out
+831488 bytes (831 kB, 812 KiB) copied, 0.00381928 s, 218 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+203 records in
+204+0 records out
+835584 bytes (836 kB, 816 KiB) copied, 0.00383346 s, 218 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+204 records in
+205+0 records out
+839680 bytes (840 kB, 820 KiB) copied, 0.0038471 s, 218 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+205 records in
+206+0 records out
+843776 bytes (844 kB, 824 KiB) copied, 0.00386123 s, 219 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+206 records in
+207+0 records out
+847872 bytes (848 kB, 828 KiB) copied, 0.00387537 s, 219 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+207 records in
+208+0 records out
+851968 bytes (852 kB, 832 KiB) copied, 0.00388954 s, 219 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+208 records in
+209+0 records out
+856064 bytes (856 kB, 836 KiB) copied, 0.00390327 s, 219 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+209 records in
+210+0 records out
+860160 bytes (860 kB, 840 KiB) copied, 0.00391737 s, 220 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+210 records in
+211+0 records out
+864256 bytes (864 kB, 844 KiB) copied, 0.00393345 s, 220 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+211 records in
+212+0 records out
+868352 bytes (868 kB, 848 KiB) copied, 0.00394757 s, 220 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+212 records in
+213+0 records out
+872448 bytes (872 kB, 852 KiB) copied, 0.00396161 s, 220 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+213 records in
+214+0 records out
+876544 bytes (877 kB, 856 KiB) copied, 0.00397567 s, 220 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+214 records in
+215+0 records out
+880640 bytes (881 kB, 860 KiB) copied, 0.00398966 s, 221 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+215 records in
+216+0 records out
+884736 bytes (885 kB, 864 KiB) copied, 0.00400377 s, 221 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+216 records in
+217+0 records out
+888832 bytes (889 kB, 868 KiB) copied, 0.00401781 s, 221 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+217 records in
+218+0 records out
+892928 bytes (893 kB, 872 KiB) copied, 0.00403179 s, 221 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+218 records in
+219+0 records out
+897024 bytes (897 kB, 876 KiB) copied, 0.00404583 s, 222 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+219 records in
+220+0 records out
+901120 bytes (901 kB, 880 KiB) copied, 0.00405981 s, 222 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+220 records in
+221+0 records out
+905216 bytes (905 kB, 884 KiB) copied, 0.00407381 s, 222 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+221 records in
+222+0 records out
+909312 bytes (909 kB, 888 KiB) copied, 0.00408782 s, 222 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+222 records in
+223+0 records out
+913408 bytes (913 kB, 892 KiB) copied, 0.00410176 s, 223 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+223 records in
+224+0 records out
+917504 bytes (918 kB, 896 KiB) copied, 0.00411571 s, 223 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+224 records in
+225+0 records out
+921600 bytes (922 kB, 900 KiB) copied, 0.00412983 s, 223 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+225 records in
+226+0 records out
+925696 bytes (926 kB, 904 KiB) copied, 0.00414499 s, 223 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+226 records in
+227+0 records out
+929792 bytes (930 kB, 908 KiB) copied, 0.00415915 s, 224 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+227 records in
+228+0 records out
+933888 bytes (934 kB, 912 KiB) copied, 0.00417309 s, 224 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+228 records in
+229+0 records out
+937984 bytes (938 kB, 916 KiB) copied, 0.00418711 s, 224 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+229 records in
+230+0 records out
+942080 bytes (942 kB, 920 KiB) copied, 0.00420112 s, 224 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+230 records in
+231+0 records out
+946176 bytes (946 kB, 924 KiB) copied, 0.00421526 s, 224 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+231 records in
+232+0 records out
+950272 bytes (950 kB, 928 KiB) copied, 0.00422922 s, 225 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+232 records in
+233+0 records out
+954368 bytes (954 kB, 932 KiB) copied, 0.00424336 s, 225 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+233 records in
+234+0 records out
+958464 bytes (958 kB, 936 KiB) copied, 0.00425737 s, 225 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+234 records in
+235+0 records out
+962560 bytes (963 kB, 940 KiB) copied, 0.00427136 s, 225 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+235 records in
+236+0 records out
+966656 bytes (967 kB, 944 KiB) copied, 0.00428542 s, 226 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+236 records in
+237+0 records out
+970752 bytes (971 kB, 948 KiB) copied, 0.00429946 s, 226 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+237 records in
+238+0 records out
+974848 bytes (975 kB, 952 KiB) copied, 0.00431298 s, 226 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+238 records in
+239+0 records out
+978944 bytes (979 kB, 956 KiB) copied, 0.00432697 s, 226 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+239 records in
+240+0 records out
+983040 bytes (983 kB, 960 KiB) copied, 0.00434104 s, 226 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+240 records in
+241+0 records out
+987136 bytes (987 kB, 964 KiB) copied, 0.00435745 s, 227 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+241 records in
+242+0 records out
+991232 bytes (991 kB, 968 KiB) copied, 0.00437158 s, 227 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+242 records in
+243+0 records out
+995328 bytes (995 kB, 972 KiB) copied, 0.00438573 s, 227 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+243 records in
+244+0 records out
+999424 bytes (999 kB, 976 KiB) copied, 0.00439969 s, 227 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+244 records in
+245+0 records out
+1003520 bytes (1.0 MB, 980 KiB) copied, 0.00441365 s, 227 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+245 records in
+246+0 records out
+1007616 bytes (1.0 MB, 984 KiB) copied, 0.00442781 s, 228 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+246 records in
+247+0 records out
+1011712 bytes (1.0 MB, 988 KiB) copied, 0.00444199 s, 228 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+247 records in
+248+0 records out
+1015808 bytes (1.0 MB, 992 KiB) copied, 0.00445601 s, 228 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+248 records in
+249+0 records out
+1019904 bytes (1.0 MB, 996 KiB) copied, 0.00447018 s, 228 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+249 records in
+250+0 records out
+1024000 bytes (1.0 MB, 1000 KiB) copied, 0.00448429 s, 228 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+250 records in
+251+0 records out
+1028096 bytes (1.0 MB, 1004 KiB) copied, 0.00449844 s, 229 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+251 records in
+252+0 records out
+1032192 bytes (1.0 MB, 1008 KiB) copied, 0.0045127 s, 229 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+252 records in
+253+0 records out
+1036288 bytes (1.0 MB, 1012 KiB) copied, 0.00452799 s, 229 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+253 records in
+254+0 records out
+1040384 bytes (1.0 MB, 1016 KiB) copied, 0.00454218 s, 229 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+254 records in
+255+0 records out
+1044480 bytes (1.0 MB, 1020 KiB) copied, 0.0045562 s, 229 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+255 records in
+256+0 records out
+1048576 bytes (1.0 MB, 1.0 MiB) copied, 0.00457044 s, 229 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+256 records in
+257+0 records out
+1052672 bytes (1.1 MB, 1.0 MiB) copied, 0.00458523 s, 230 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+257 records in
+258+0 records out
+1056768 bytes (1.1 MB, 1.0 MiB) copied, 0.00459952 s, 230 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+258 records in
+259+0 records out
+1060864 bytes (1.1 MB, 1.0 MiB) copied, 0.00461359 s, 230 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+259 records in
+260+0 records out
+1064960 bytes (1.1 MB, 1.0 MiB) copied, 0.00462759 s, 230 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+260 records in
+261+0 records out
+1069056 bytes (1.1 MB, 1.0 MiB) copied, 0.00464162 s, 230 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+261 records in
+262+0 records out
+1073152 bytes (1.1 MB, 1.0 MiB) copied, 0.00465516 s, 231 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+262 records in
+263+0 records out
+1077248 bytes (1.1 MB, 1.0 MiB) copied, 0.00466919 s, 231 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+263 records in
+264+0 records out
+1081344 bytes (1.1 MB, 1.0 MiB) copied, 0.00468326 s, 231 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+264 records in
+265+0 records out
+1085440 bytes (1.1 MB, 1.0 MiB) copied, 0.00469726 s, 231 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+265 records in
+266+0 records out
+1089536 bytes (1.1 MB, 1.0 MiB) copied, 0.00471125 s, 231 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+266 records in
+267+0 records out
+1093632 bytes (1.1 MB, 1.0 MiB) copied, 0.0047254 s, 231 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+267 records in
+268+0 records out
+1097728 bytes (1.1 MB, 1.0 MiB) copied, 0.0047396 s, 232 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+268 records in
+269+0 records out
+1101824 bytes (1.1 MB, 1.1 MiB) copied, 0.00475372 s, 232 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+269 records in
+270+0 records out
+1105920 bytes (1.1 MB, 1.1 MiB) copied, 0.00476785 s, 232 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+270 records in
+271+0 records out
+1110016 bytes (1.1 MB, 1.1 MiB) copied, 0.00478419 s, 232 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+271 records in
+272+0 records out
+1114112 bytes (1.1 MB, 1.1 MiB) copied, 0.00479824 s, 232 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+272 records in
+273+0 records out
+1118208 bytes (1.1 MB, 1.1 MiB) copied, 0.00481213 s, 232 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+273 records in
+274+0 records out
+1122304 bytes (1.1 MB, 1.1 MiB) copied, 0.0048261 s, 233 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+274 records in
+275+0 records out
+1126400 bytes (1.1 MB, 1.1 MiB) copied, 0.00484015 s, 233 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+275 records in
+276+0 records out
+1130496 bytes (1.1 MB, 1.1 MiB) copied, 0.0048543 s, 233 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+276 records in
+277+0 records out
+1134592 bytes (1.1 MB, 1.1 MiB) copied, 0.00486849 s, 233 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+277 records in
+278+0 records out
+1138688 bytes (1.1 MB, 1.1 MiB) copied, 0.00488256 s, 233 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+278 records in
+279+0 records out
+1142784 bytes (1.1 MB, 1.1 MiB) copied, 0.00489668 s, 233 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+279 records in
+280+0 records out
+1146880 bytes (1.1 MB, 1.1 MiB) copied, 0.00491076 s, 234 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+280 records in
+281+0 records out
+1150976 bytes (1.2 MB, 1.1 MiB) copied, 0.00492598 s, 234 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+281 records in
+282+0 records out
+1155072 bytes (1.2 MB, 1.1 MiB) copied, 0.00494006 s, 234 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+282 records in
+283+0 records out
+1159168 bytes (1.2 MB, 1.1 MiB) copied, 0.00495426 s, 234 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+283 records in
+284+0 records out
+1163264 bytes (1.2 MB, 1.1 MiB) copied, 0.00496777 s, 234 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+284 records in
+285+0 records out
+1167360 bytes (1.2 MB, 1.1 MiB) copied, 0.00498174 s, 234 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+285 records in
+286+0 records out
+1171456 bytes (1.2 MB, 1.1 MiB) copied, 0.00499581 s, 234 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+286 records in
+287+0 records out
+1175552 bytes (1.2 MB, 1.1 MiB) copied, 0.00500991 s, 235 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+287 records in
+288+0 records out
+1179648 bytes (1.2 MB, 1.1 MiB) copied, 0.00502398 s, 235 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+288 records in
+289+0 records out
+1183744 bytes (1.2 MB, 1.1 MiB) copied, 0.00503813 s, 235 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+289 records in
+290+0 records out
+1187840 bytes (1.2 MB, 1.1 MiB) copied, 0.00505229 s, 235 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+290 records in
+291+0 records out
+1191936 bytes (1.2 MB, 1.1 MiB) copied, 0.00506635 s, 235 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+291 records in
+292+0 records out
+1196032 bytes (1.2 MB, 1.1 MiB) copied, 0.00508042 s, 235 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+292 records in
+293+0 records out
+1200128 bytes (1.2 MB, 1.1 MiB) copied, 0.00509463 s, 236 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+293 records in
+294+0 records out
+1204224 bytes (1.2 MB, 1.1 MiB) copied, 0.00510884 s, 236 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+294 records in
+295+0 records out
+1208320 bytes (1.2 MB, 1.2 MiB) copied, 0.00512288 s, 236 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+295 records in
+296+0 records out
+1212416 bytes (1.2 MB, 1.2 MiB) copied, 0.00513695 s, 236 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+296 records in
+297+0 records out
+1216512 bytes (1.2 MB, 1.2 MiB) copied, 0.00515111 s, 236 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+297 records in
+298+0 records out
+1220608 bytes (1.2 MB, 1.2 MiB) copied, 0.00516518 s, 236 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+298 records in
+299+0 records out
+1224704 bytes (1.2 MB, 1.2 MiB) copied, 0.00517925 s, 236 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+299 records in
+300+0 records out
+1228800 bytes (1.2 MB, 1.2 MiB) copied, 0.0051934 s, 237 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+300 records in
+301+0 records out
+1232896 bytes (1.2 MB, 1.2 MiB) copied, 0.00520983 s, 237 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+301 records in
+302+0 records out
+1236992 bytes (1.2 MB, 1.2 MiB) copied, 0.00522392 s, 237 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+302 records in
+303+0 records out
+1241088 bytes (1.2 MB, 1.2 MiB) copied, 0.00523791 s, 237 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+303 records in
+304+0 records out
+1245184 bytes (1.2 MB, 1.2 MiB) copied, 0.00525202 s, 237 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+304 records in
+305+0 records out
+1249280 bytes (1.2 MB, 1.2 MiB) copied, 0.00526606 s, 237 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+305 records in
+306+0 records out
+1253376 bytes (1.3 MB, 1.2 MiB) copied, 0.00528017 s, 237 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+306 records in
+307+0 records out
+1257472 bytes (1.3 MB, 1.2 MiB) copied, 0.00529431 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+307 records in
+308+0 records out
+1261568 bytes (1.3 MB, 1.2 MiB) copied, 0.0053083 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+308 records in
+309+0 records out
+1265664 bytes (1.3 MB, 1.2 MiB) copied, 0.00532358 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+309 records in
+310+0 records out
+1269760 bytes (1.3 MB, 1.2 MiB) copied, 0.00533774 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+310 records in
+311+0 records out
+1273856 bytes (1.3 MB, 1.2 MiB) copied, 0.00535173 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+311 records in
+312+0 records out
+1277952 bytes (1.3 MB, 1.2 MiB) copied, 0.00536575 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+312 records in
+313+0 records out
+1282048 bytes (1.3 MB, 1.2 MiB) copied, 0.00537984 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+313 records in
+314+0 records out
+1286144 bytes (1.3 MB, 1.2 MiB) copied, 0.00539382 s, 238 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+314 records in
+315+0 records out
+1290240 bytes (1.3 MB, 1.2 MiB) copied, 0.00540798 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+315 records in
+316+0 records out
+1294336 bytes (1.3 MB, 1.2 MiB) copied, 0.00542209 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+316 records in
+317+0 records out
+1298432 bytes (1.3 MB, 1.2 MiB) copied, 0.00543593 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+317 records in
+318+0 records out
+1302528 bytes (1.3 MB, 1.2 MiB) copied, 0.00544996 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+318 records in
+319+0 records out
+1306624 bytes (1.3 MB, 1.2 MiB) copied, 0.00546402 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+319 records in
+320+0 records out
+1310720 bytes (1.3 MB, 1.2 MiB) copied, 0.00547811 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+320 records in
+321+0 records out
+1314816 bytes (1.3 MB, 1.3 MiB) copied, 0.00549305 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+321 records in
+322+0 records out
+1318912 bytes (1.3 MB, 1.3 MiB) copied, 0.00550712 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+322 records in
+323+0 records out
+1323008 bytes (1.3 MB, 1.3 MiB) copied, 0.00552108 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+323 records in
+324+0 records out
+1327104 bytes (1.3 MB, 1.3 MiB) copied, 0.00553515 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+324 records in
+325+0 records out
+1331200 bytes (1.3 MB, 1.3 MiB) copied, 0.00554944 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+325 records in
+326+0 records out
+1335296 bytes (1.3 MB, 1.3 MiB) copied, 0.00556353 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+326 records in
+327+0 records out
+1339392 bytes (1.3 MB, 1.3 MiB) copied, 0.00557794 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+327 records in
+328+0 records out
+1343488 bytes (1.3 MB, 1.3 MiB) copied, 0.00559202 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+328 records in
+329+0 records out
+1347584 bytes (1.3 MB, 1.3 MiB) copied, 0.00560623 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+329 records in
+330+0 records out
+1351680 bytes (1.4 MB, 1.3 MiB) copied, 0.00562002 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+330 records in
+331+0 records out
+1355776 bytes (1.4 MB, 1.3 MiB) copied, 0.00563642 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+331 records in
+332+0 records out
+1359872 bytes (1.4 MB, 1.3 MiB) copied, 0.00565057 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+332 records in
+333+0 records out
+1363968 bytes (1.4 MB, 1.3 MiB) copied, 0.0056646 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+333 records in
+334+0 records out
+1368064 bytes (1.4 MB, 1.3 MiB) copied, 0.00567857 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+334 records in
+335+0 records out
+1372160 bytes (1.4 MB, 1.3 MiB) copied, 0.00569264 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+335 records in
+336+0 records out
+1376256 bytes (1.4 MB, 1.3 MiB) copied, 0.00570656 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+336 records in
+337+0 records out
+1380352 bytes (1.4 MB, 1.3 MiB) copied, 0.00572179 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+337 records in
+338+0 records out
+1384448 bytes (1.4 MB, 1.3 MiB) copied, 0.00573582 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+338 records in
+339+0 records out
+1388544 bytes (1.4 MB, 1.3 MiB) copied, 0.00574992 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+339 records in
+340+0 records out
+1392640 bytes (1.4 MB, 1.3 MiB) copied, 0.00579835 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+340 records in
+341+0 records out
+1396736 bytes (1.4 MB, 1.3 MiB) copied, 0.00582511 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+341 records in
+342+0 records out
+1400832 bytes (1.4 MB, 1.3 MiB) copied, 0.00584909 s, 239 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+342 records in
+343+0 records out
+1404928 bytes (1.4 MB, 1.3 MiB) copied, 0.00586348 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+343 records in
+344+0 records out
+1409024 bytes (1.4 MB, 1.3 MiB) copied, 0.00587759 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+344 records in
+345+0 records out
+1413120 bytes (1.4 MB, 1.3 MiB) copied, 0.0058917 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+345 records in
+346+0 records out
+1417216 bytes (1.4 MB, 1.4 MiB) copied, 0.00590577 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+346 records in
+347+0 records out
+1421312 bytes (1.4 MB, 1.4 MiB) copied, 0.00591992 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+347 records in
+348+0 records out
+1425408 bytes (1.4 MB, 1.4 MiB) copied, 0.00593395 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+348 records in
+349+0 records out
+1429504 bytes (1.4 MB, 1.4 MiB) copied, 0.0059479 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+349 records in
+350+0 records out
+1433600 bytes (1.4 MB, 1.4 MiB) copied, 0.00596183 s, 240 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+350 records in
+351+0 records out
+1437696 bytes (1.4 MB, 1.4 MiB) copied, 0.00597589 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+351 records in
+352+0 records out
+1441792 bytes (1.4 MB, 1.4 MiB) copied, 0.00598999 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+352 records in
+353+0 records out
+1445888 bytes (1.4 MB, 1.4 MiB) copied, 0.00600413 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+353 records in
+354+0 records out
+1449984 bytes (1.4 MB, 1.4 MiB) copied, 0.00601827 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+354 records in
+355+0 records out
+1454080 bytes (1.5 MB, 1.4 MiB) copied, 0.00603233 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+355 records in
+356+0 records out
+1458176 bytes (1.5 MB, 1.4 MiB) copied, 0.00604636 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+356 records in
+357+0 records out
+1462272 bytes (1.5 MB, 1.4 MiB) copied, 0.00606029 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+357 records in
+358+0 records out
+1466368 bytes (1.5 MB, 1.4 MiB) copied, 0.00607455 s, 241 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+358 records in
+359+0 records out
+1470464 bytes (1.5 MB, 1.4 MiB) copied, 0.00608862 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+359 records in
+360+0 records out
+1474560 bytes (1.5 MB, 1.4 MiB) copied, 0.00610271 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+360 records in
+361+0 records out
+1478656 bytes (1.5 MB, 1.4 MiB) copied, 0.00611915 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+361 records in
+362+0 records out
+1482752 bytes (1.5 MB, 1.4 MiB) copied, 0.00613318 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+362 records in
+363+0 records out
+1486848 bytes (1.5 MB, 1.4 MiB) copied, 0.00614664 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+363 records in
+364+0 records out
+1490944 bytes (1.5 MB, 1.4 MiB) copied, 0.00616194 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+364 records in
+365+0 records out
+1495040 bytes (1.5 MB, 1.4 MiB) copied, 0.00617607 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+365 records in
+366+0 records out
+1499136 bytes (1.5 MB, 1.4 MiB) copied, 0.00619018 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+366 records in
+367+0 records out
+1503232 bytes (1.5 MB, 1.4 MiB) copied, 0.00620431 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+367 records in
+368+0 records out
+1507328 bytes (1.5 MB, 1.4 MiB) copied, 0.00621817 s, 242 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+368 records in
+369+0 records out
+1511424 bytes (1.5 MB, 1.4 MiB) copied, 0.00623228 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+369 records in
+370+0 records out
+1515520 bytes (1.5 MB, 1.4 MiB) copied, 0.00624632 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+370 records in
+371+0 records out
+1519616 bytes (1.5 MB, 1.4 MiB) copied, 0.0062604 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+371 records in
+372+0 records out
+1523712 bytes (1.5 MB, 1.5 MiB) copied, 0.00627457 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+372 records in
+373+0 records out
+1527808 bytes (1.5 MB, 1.5 MiB) copied, 0.00628869 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+373 records in
+374+0 records out
+1531904 bytes (1.5 MB, 1.5 MiB) copied, 0.00630278 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+374 records in
+375+0 records out
+1536000 bytes (1.5 MB, 1.5 MiB) copied, 0.00631687 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+375 records in
+376+0 records out
+1540096 bytes (1.5 MB, 1.5 MiB) copied, 0.00633087 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+376 records in
+377+0 records out
+1544192 bytes (1.5 MB, 1.5 MiB) copied, 0.00634514 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+377 records in
+378+0 records out
+1548288 bytes (1.5 MB, 1.5 MiB) copied, 0.00635933 s, 243 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+378 records in
+379+0 records out
+1552384 bytes (1.6 MB, 1.5 MiB) copied, 0.00637329 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+379 records in
+380+0 records out
+1556480 bytes (1.6 MB, 1.5 MiB) copied, 0.00638736 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+380 records in
+381+0 records out
+1560576 bytes (1.6 MB, 1.5 MiB) copied, 0.00640133 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+381 records in
+382+0 records out
+1564672 bytes (1.6 MB, 1.5 MiB) copied, 0.00641531 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+382 records in
+383+0 records out
+1568768 bytes (1.6 MB, 1.5 MiB) copied, 0.00642922 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+383 records in
+384+0 records out
+1572864 bytes (1.6 MB, 1.5 MiB) copied, 0.00644333 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+384 records in
+385+0 records out
+1576960 bytes (1.6 MB, 1.5 MiB) copied, 0.00645816 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+385 records in
+386+0 records out
+1581056 bytes (1.6 MB, 1.5 MiB) copied, 0.00647229 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+386 records in
+387+0 records out
+1585152 bytes (1.6 MB, 1.5 MiB) copied, 0.00648632 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+387 records in
+388+0 records out
+1589248 bytes (1.6 MB, 1.5 MiB) copied, 0.00650036 s, 244 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+388 records in
+389+0 records out
+1593344 bytes (1.6 MB, 1.5 MiB) copied, 0.00651434 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+389 records in
+390+0 records out
+1597440 bytes (1.6 MB, 1.5 MiB) copied, 0.00652856 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+390 records in
+391+0 records out
+1601536 bytes (1.6 MB, 1.5 MiB) copied, 0.00654496 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+391 records in
+392+0 records out
+1605632 bytes (1.6 MB, 1.5 MiB) copied, 0.00656008 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+392 records in
+393+0 records out
+1609728 bytes (1.6 MB, 1.5 MiB) copied, 0.00657413 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+393 records in
+394+0 records out
+1613824 bytes (1.6 MB, 1.5 MiB) copied, 0.00658816 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+394 records in
+395+0 records out
+1617920 bytes (1.6 MB, 1.5 MiB) copied, 0.00660219 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+395 records in
+396+0 records out
+1622016 bytes (1.6 MB, 1.5 MiB) copied, 0.00661631 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+396 records in
+397+0 records out
+1626112 bytes (1.6 MB, 1.6 MiB) copied, 0.00663044 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+397 records in
+398+0 records out
+1630208 bytes (1.6 MB, 1.6 MiB) copied, 0.00664469 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+398 records in
+399+0 records out
+1634304 bytes (1.6 MB, 1.6 MiB) copied, 0.00665878 s, 245 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+399 records in
+400+0 records out
+1638400 bytes (1.6 MB, 1.6 MiB) copied, 0.00667282 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+400 records in
+401+0 records out
+1642496 bytes (1.6 MB, 1.6 MiB) copied, 0.00668691 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+401 records in
+402+0 records out
+1646592 bytes (1.6 MB, 1.6 MiB) copied, 0.00670093 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+402 records in
+403+0 records out
+1650688 bytes (1.7 MB, 1.6 MiB) copied, 0.00671493 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+403 records in
+404+0 records out
+1654784 bytes (1.7 MB, 1.6 MiB) copied, 0.00672898 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+404 records in
+405+0 records out
+1658880 bytes (1.7 MB, 1.6 MiB) copied, 0.00674311 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+405 records in
+406+0 records out
+1662976 bytes (1.7 MB, 1.6 MiB) copied, 0.00675717 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+406 records in
+407+0 records out
+1667072 bytes (1.7 MB, 1.6 MiB) copied, 0.00677117 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+407 records in
+408+0 records out
+1671168 bytes (1.7 MB, 1.6 MiB) copied, 0.00678524 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+408 records in
+409+0 records out
+1675264 bytes (1.7 MB, 1.6 MiB) copied, 0.006799 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+409 records in
+410+0 records out
+1679360 bytes (1.7 MB, 1.6 MiB) copied, 0.00681306 s, 246 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+410 records in
+411+0 records out
+1683456 bytes (1.7 MB, 1.6 MiB) copied, 0.00682714 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+411 records in
+412+0 records out
+1687552 bytes (1.7 MB, 1.6 MiB) copied, 0.00684129 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+412 records in
+413+0 records out
+1691648 bytes (1.7 MB, 1.6 MiB) copied, 0.00685531 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+413 records in
+414+0 records out
+1695744 bytes (1.7 MB, 1.6 MiB) copied, 0.00686935 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+414 records in
+415+0 records out
+1699840 bytes (1.7 MB, 1.6 MiB) copied, 0.00688352 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+415 records in
+416+0 records out
+1703936 bytes (1.7 MB, 1.6 MiB) copied, 0.00689757 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+416 records in
+417+0 records out
+1708032 bytes (1.7 MB, 1.6 MiB) copied, 0.00691173 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+417 records in
+418+0 records out
+1712128 bytes (1.7 MB, 1.6 MiB) copied, 0.00692529 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+418 records in
+419+0 records out
+1716224 bytes (1.7 MB, 1.6 MiB) copied, 0.00693928 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+419 records in
+420+0 records out
+1720320 bytes (1.7 MB, 1.6 MiB) copied, 0.0069562 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+420 records in
+421+0 records out
+1724416 bytes (1.7 MB, 1.6 MiB) copied, 0.00697018 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+421 records in
+422+0 records out
+1728512 bytes (1.7 MB, 1.6 MiB) copied, 0.0069842 s, 247 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+422 records in
+423+0 records out
+1732608 bytes (1.7 MB, 1.7 MiB) copied, 0.00699826 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+423 records in
+424+0 records out
+1736704 bytes (1.7 MB, 1.7 MiB) copied, 0.0070125 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+424 records in
+425+0 records out
+1740800 bytes (1.7 MB, 1.7 MiB) copied, 0.00702673 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+425 records in
+426+0 records out
+1744896 bytes (1.7 MB, 1.7 MiB) copied, 0.00704087 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+426 records in
+427+0 records out
+1748992 bytes (1.7 MB, 1.7 MiB) copied, 0.00705497 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+427 records in
+428+0 records out
+1753088 bytes (1.8 MB, 1.7 MiB) copied, 0.00706899 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+428 records in
+429+0 records out
+1757184 bytes (1.8 MB, 1.7 MiB) copied, 0.00708313 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+429 records in
+430+0 records out
+1761280 bytes (1.8 MB, 1.7 MiB) copied, 0.00709723 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+430 records in
+431+0 records out
+1765376 bytes (1.8 MB, 1.7 MiB) copied, 0.00711135 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+431 records in
+432+0 records out
+1769472 bytes (1.8 MB, 1.7 MiB) copied, 0.00712547 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+432 records in
+433+0 records out
+1773568 bytes (1.8 MB, 1.7 MiB) copied, 0.00713966 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+433 records in
+434+0 records out
+1777664 bytes (1.8 MB, 1.7 MiB) copied, 0.0071537 s, 248 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+434 records in
+435+0 records out
+1781760 bytes (1.8 MB, 1.7 MiB) copied, 0.00716786 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+435 records in
+436+0 records out
+1785856 bytes (1.8 MB, 1.7 MiB) copied, 0.00718207 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+436 records in
+437+0 records out
+1789952 bytes (1.8 MB, 1.7 MiB) copied, 0.00719618 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+437 records in
+438+0 records out
+1794048 bytes (1.8 MB, 1.7 MiB) copied, 0.00721041 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+438 records in
+439+0 records out
+1798144 bytes (1.8 MB, 1.7 MiB) copied, 0.00722465 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+439 records in
+440+0 records out
+1802240 bytes (1.8 MB, 1.7 MiB) copied, 0.00723866 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+440 records in
+441+0 records out
+1806336 bytes (1.8 MB, 1.7 MiB) copied, 0.00725278 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+441 records in
+442+0 records out
+1810432 bytes (1.8 MB, 1.7 MiB) copied, 0.00726683 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+442 records in
+443+0 records out
+1814528 bytes (1.8 MB, 1.7 MiB) copied, 0.00728088 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+443 records in
+444+0 records out
+1818624 bytes (1.8 MB, 1.7 MiB) copied, 0.0072949 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+444 records in
+445+0 records out
+1822720 bytes (1.8 MB, 1.7 MiB) copied, 0.00730901 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+445 records in
+446+0 records out
+1826816 bytes (1.8 MB, 1.7 MiB) copied, 0.00732322 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+446 records in
+447+0 records out
+1830912 bytes (1.8 MB, 1.7 MiB) copied, 0.0073384 s, 249 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+447 records in
+448+0 records out
+1835008 bytes (1.8 MB, 1.8 MiB) copied, 0.00735255 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+448 records in
+449+0 records out
+1839104 bytes (1.8 MB, 1.8 MiB) copied, 0.00736734 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+449 records in
+450+0 records out
+1843200 bytes (1.8 MB, 1.8 MiB) copied, 0.0073837 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+450 records in
+451+0 records out
+1847296 bytes (1.8 MB, 1.8 MiB) copied, 0.00739787 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+451 records in
+452+0 records out
+1851392 bytes (1.9 MB, 1.8 MiB) copied, 0.00741201 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+452 records in
+453+0 records out
+1855488 bytes (1.9 MB, 1.8 MiB) copied, 0.00742617 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+453 records in
+454+0 records out
+1859584 bytes (1.9 MB, 1.8 MiB) copied, 0.00744028 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+454 records in
+455+0 records out
+1863680 bytes (1.9 MB, 1.8 MiB) copied, 0.00745436 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+455 records in
+456+0 records out
+1867776 bytes (1.9 MB, 1.8 MiB) copied, 0.00746846 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+456 records in
+457+0 records out
+1871872 bytes (1.9 MB, 1.8 MiB) copied, 0.00748233 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+457 records in
+458+0 records out
+1875968 bytes (1.9 MB, 1.8 MiB) copied, 0.00749637 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+458 records in
+459+0 records out
+1880064 bytes (1.9 MB, 1.8 MiB) copied, 0.00751041 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+459 records in
+460+0 records out
+1884160 bytes (1.9 MB, 1.8 MiB) copied, 0.00752458 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+460 records in
+461+0 records out
+1888256 bytes (1.9 MB, 1.8 MiB) copied, 0.00753867 s, 250 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+461 records in
+462+0 records out
+1892352 bytes (1.9 MB, 1.8 MiB) copied, 0.00755288 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+462 records in
+463+0 records out
+1896448 bytes (1.9 MB, 1.8 MiB) copied, 0.00756692 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+463 records in
+464+0 records out
+1900544 bytes (1.9 MB, 1.8 MiB) copied, 0.00758089 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+464 records in
+465+0 records out
+1904640 bytes (1.9 MB, 1.8 MiB) copied, 0.00759499 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+465 records in
+466+0 records out
+1908736 bytes (1.9 MB, 1.8 MiB) copied, 0.00760861 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+466 records in
+467+0 records out
+1912832 bytes (1.9 MB, 1.8 MiB) copied, 0.00762275 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+467 records in
+468+0 records out
+1916928 bytes (1.9 MB, 1.8 MiB) copied, 0.00763677 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+468 records in
+469+0 records out
+1921024 bytes (1.9 MB, 1.8 MiB) copied, 0.00765065 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+469 records in
+470+0 records out
+1925120 bytes (1.9 MB, 1.8 MiB) copied, 0.00766474 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+470 records in
+471+0 records out
+1929216 bytes (1.9 MB, 1.8 MiB) copied, 0.00767873 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+471 records in
+472+0 records out
+1933312 bytes (1.9 MB, 1.8 MiB) copied, 0.00769279 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+472 records in
+473+0 records out
+1937408 bytes (1.9 MB, 1.8 MiB) copied, 0.0077069 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+473 records in
+474+0 records out
+1941504 bytes (1.9 MB, 1.9 MiB) copied, 0.007721 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+474 records in
+475+0 records out
+1945600 bytes (1.9 MB, 1.9 MiB) copied, 0.00773632 s, 251 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+475 records in
+476+0 records out
+1949696 bytes (1.9 MB, 1.9 MiB) copied, 0.00775042 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+476 records in
+477+0 records out
+1953792 bytes (2.0 MB, 1.9 MiB) copied, 0.00776414 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+477 records in
+478+0 records out
+1957888 bytes (2.0 MB, 1.9 MiB) copied, 0.00777842 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+478 records in
+479+0 records out
+1961984 bytes (2.0 MB, 1.9 MiB) copied, 0.00779254 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+479 records in
+480+0 records out
+1966080 bytes (2.0 MB, 1.9 MiB) copied, 0.00780901 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+480 records in
+481+0 records out
+1970176 bytes (2.0 MB, 1.9 MiB) copied, 0.00782315 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+481 records in
+482+0 records out
+1974272 bytes (2.0 MB, 1.9 MiB) copied, 0.00783722 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+482 records in
+483+0 records out
+1978368 bytes (2.0 MB, 1.9 MiB) copied, 0.00785124 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+483 records in
+484+0 records out
+1982464 bytes (2.0 MB, 1.9 MiB) copied, 0.00786537 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+484 records in
+485+0 records out
+1986560 bytes (2.0 MB, 1.9 MiB) copied, 0.00787937 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+485 records in
+486+0 records out
+1990656 bytes (2.0 MB, 1.9 MiB) copied, 0.00789352 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+486 records in
+487+0 records out
+1994752 bytes (2.0 MB, 1.9 MiB) copied, 0.00790752 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+487 records in
+488+0 records out
+1998848 bytes (2.0 MB, 1.9 MiB) copied, 0.00792159 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+488 records in
+489+0 records out
+2002944 bytes (2.0 MB, 1.9 MiB) copied, 0.00793582 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+489 records in
+490+0 records out
+2007040 bytes (2.0 MB, 1.9 MiB) copied, 0.00795001 s, 252 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+490 records in
+491+0 records out
+2011136 bytes (2.0 MB, 1.9 MiB) copied, 0.00796414 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+491 records in
+492+0 records out
+2015232 bytes (2.0 MB, 1.9 MiB) copied, 0.00797825 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+492 records in
+493+0 records out
+2019328 bytes (2.0 MB, 1.9 MiB) copied, 0.00799215 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+493 records in
+494+0 records out
+2023424 bytes (2.0 MB, 1.9 MiB) copied, 0.00800613 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+494 records in
+495+0 records out
+2027520 bytes (2.0 MB, 1.9 MiB) copied, 0.00802031 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+495 records in
+496+0 records out
+2031616 bytes (2.0 MB, 1.9 MiB) copied, 0.00803436 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+496 records in
+497+0 records out
+2035712 bytes (2.0 MB, 1.9 MiB) copied, 0.00804848 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+497 records in
+498+0 records out
+2039808 bytes (2.0 MB, 1.9 MiB) copied, 0.00806255 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+498 records in
+499+0 records out
+2043904 bytes (2.0 MB, 1.9 MiB) copied, 0.00807667 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+499 records in
+500+0 records out
+2048000 bytes (2.0 MB, 2.0 MiB) copied, 0.00809077 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+500 records in
+501+0 records out
+2052096 bytes (2.1 MB, 2.0 MiB) copied, 0.00810496 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+501 records in
+502+0 records out
+2056192 bytes (2.1 MB, 2.0 MiB) copied, 0.00811897 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+502 records in
+503+0 records out
+2060288 bytes (2.1 MB, 2.0 MiB) copied, 0.00813405 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+503 records in
+504+0 records out
+2064384 bytes (2.1 MB, 2.0 MiB) copied, 0.00814818 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+504 records in
+505+0 records out
+2068480 bytes (2.1 MB, 2.0 MiB) copied, 0.00816229 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+505 records in
+506+0 records out
+2072576 bytes (2.1 MB, 2.0 MiB) copied, 0.00817629 s, 253 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+506 records in
+507+0 records out
+2076672 bytes (2.1 MB, 2.0 MiB) copied, 0.00819033 s, 254 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+507 records in
+508+0 records out
+2080768 bytes (2.1 MB, 2.0 MiB) copied, 0.00820452 s, 254 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+508 records in
+509+0 records out
+2084864 bytes (2.1 MB, 2.0 MiB) copied, 0.00821866 s, 254 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+509 records in
+510+0 records out
+2088960 bytes (2.1 MB, 2.0 MiB) copied, 0.00823503 s, 254 MB/s
+dd: error reading '/dev/mtd0': Input/output error
+1+510 records in
+511+0 records out
+2093056 bytes (2.1 MB, 2.0 MiB) copied, 0.00824931 s, 254 MB/s
+1+511 records in
+512+0 records out
+2097152 bytes (2.1 MB, 2.0 MiB) copied, 0.00825994 s, 254 MB/s

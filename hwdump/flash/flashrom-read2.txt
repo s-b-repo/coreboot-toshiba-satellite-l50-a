@@ -1,0 +1,12 @@
+flashrom v1.8.0 (git:v1.8.0) on Linux 6.18.60-1-lts (x86_64)
+flashrom is free software, get the source code at https://flashrom.org
+
+Opened /dev/mtd0 successfully
+Using the Linux MTD interface, the host controller is claimed by a kernel driver.
+Chipset specific features (descriptor regions, protected ranges, write protection) are
+not available on this path. Unbind the driver to use them.
+Found Programmer flash chip "Opaque flash chip" (2048 kB, Programmer-specific) on internal.
+Reading flash... Cannot read 0x001000 bytes at 0x001000: Input/output error
+read_flash: failed to read (00000000..0x1fffff).
+Read operation failed!
+FAILED.

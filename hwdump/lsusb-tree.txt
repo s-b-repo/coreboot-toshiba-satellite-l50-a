@@ -1,0 +1,22 @@
+/:  Bus 001.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/14p, 480M
+    ID 1d6b:0002 Linux Foundation 2.0 root hub
+    |__ Port 005: Dev 002, If 0, Class=Mass Storage, Driver=usb-storage, 480M
+        ID 058f:6366 Alcor Micro Corp. Multi Flash Reader
+    |__ Port 010: Dev 003, If 0, Class=Video, Driver=uvcvideo, 480M
+        ID 04ca:701a Lite-On Technology Corp. TOSHIBA Web Camera - FHD
+    |__ Port 010: Dev 003, If 1, Class=Video, Driver=uvcvideo, 480M
+        ID 04ca:701a Lite-On Technology Corp. TOSHIBA Web Camera - FHD
+/:  Bus 002.Port 001: Dev 001, Class=root_hub, Driver=ehci-pci/2p, 480M
+    ID 1d6b:0002 Linux Foundation 2.0 root hub
+    |__ Port 001: Dev 002, If 0, Class=Hub, Driver=hub/6p, 480M
+        ID 8087:8008 Intel Corp. Integrated Rate Matching Hub
+        |__ Port 002: Dev 004, If 0, Class=Wireless, Driver=btusb, 12M
+            ID 0930:0220 Toshiba Corp. 
+        |__ Port 002: Dev 004, If 1, Class=Wireless, Driver=btusb, 12M
+            ID 0930:0220 Toshiba Corp. 
+/:  Bus 003.Port 001: Dev 001, Class=root_hub, Driver=xhci_hcd/4p, 5000M
+    ID 1d6b:0003 Linux Foundation 3.0 root hub
+/:  Bus 004.Port 001: Dev 001, Class=root_hub, Driver=ehci-pci/2p, 480M
+    ID 1d6b:0002 Linux Foundation 2.0 root hub
+    |__ Port 001: Dev 002, If 0, Class=Hub, Driver=hub/8p, 480M
+        ID 8087:8000 Intel Corp. Integrated Rate Matching Hub

@@ -2,8 +2,10 @@
 
 An **in-progress, never-booted** coreboot port for the Toshiba Satellite L50-A
 laptop (Haswell, i7-4700MQ, HM86 Lynx Point). This repository holds the board
-source, documentation, and the reverse-engineering notes the port was built
-from.
+source, documentation, the reverse-engineering notes the port was built
+from, and — deliberately, at the machine owner's direction — the complete
+vendor/Intel firmware dumps extracted from that owner's own unit under
+`hwdump/`, `analysis/` and `autoport-logs/` (see [Licence](#licence)).
 
 > ## ⚠️ WARNING — read this before you flash anything
 >
@@ -76,13 +78,17 @@ make crossgcc-i386 CPUS=$(nproc)      # one-time toolchain build
 ```
 
 Then configure (`make menuconfig`): vendor **Toshiba → Satellite L50-A**,
-native raminit, SeaBIOS payload. The build needs two files extracted from *your
-own* machine — they are **not** in this repo and must never be committed:
+native raminit, SeaBIOS payload. The build needs two files extracted from a
+vendor dump. The ones from the unit this port was developed on **are**
+included in this repo (published at the owner's direction):
 
-- a flash descriptor (`ifdtool -d` on your vendor dump, or the first 4 KiB of
-  the descriptor+ME chip), for `CONFIG_IFD_BIN_PATH`;
-- an Intel VBT (`vbt.bin` from `/sys/kernel/debug/dri/0/i915_vbt` on the running
-  machine), for `CONFIG_INTEL_GMA_VBT_FILE`.
+- a flash descriptor (`analysis/blobs/descriptor.bin`, also the first 4 KiB of
+  `hwdump/flash/chip0-partial.bin`), for `CONFIG_IFD_BIN_PATH`;
+- an Intel VBT (`analysis/blobs/vbt.bin`, also `hwdump/video/vbt.bin`),
+  for `CONFIG_INTEL_GMA_VBT_FILE`.
+
+Use your own machine's copies when flashing your own laptop where possible;
+these are this specific unit's dumps.
 
 `util/collect-hwinfo.sh` is the read-only script that gathers the hardware data
 a port like this needs, if you want to redo it on your own unit.
@@ -110,11 +116,30 @@ The coreboot board sources (`src/`, `Documentation/`) are
 `GPL-2.0-only`, matching coreboot. The utilities and notes are under the same
 licence. See [`LICENSE`](LICENSE).
 
-No proprietary firmware is included. This port was written from facts about the
-hardware (register values, offsets, ACPI structure). It does **not** contain
-vendor BIOS, EC, Intel ME, descriptor, or VBT code; those stay on your own
-machine. Decompiled vendor tables were used only as a private reference and are
-deliberately not published.
+**Vendor/Intel firmware dumps — deliberate exception.** Despite the GPL
+licence above applying only to the new board code, this repository also
+contains, at the explicit direction of the owner of the machine they were
+extracted from ("my PC, my hardware, my rules"; the owner states they do not
+use Windows), the complete dumps previously withheld:
+
+- `hwdump/flash/bios-chip1-read1.bin` / `-read2.bin` — vendor BIOS + EC
+  firmware (AMI Aptio, Toshiba BIOS 1.70 / EC 1.30), 4 MiB chip;
+- `hwdump/flash/chip0-partial.bin` — descriptor chip (ME area unreadable);
+- `analysis/blobs/descriptor.bin`, `analysis/blobs/vbt.bin`,
+  `hwdump/video/igd-optionrom.bin`, EDID/SPD dumps — Intel/machine blobs;
+- `hwdump/acpi/` (raw tables, including `MSDM` and `SLIC`),
+  `analysis/acpi-decompiled/` (`.dat`/`.dsl`), `hwdump/dmidecode.txt`
+  (serial numbers) and the rest of `hwdump/`, `analysis/` (including
+  `chip1-coreboot-UNTESTED.bin`) and `autoport-logs/`.
+
+Those dumps are **proprietary copyright material of their respective owners
+(Toshiba/AMI/Intel/Microsoft and others) and are not GPL-licensed**; no
+licence is granted by them. They are published solely as dumps from the
+repo owner's own hardware for research, repair and interoperability. All
+rights in them remain with their owners. The `MSDM` Windows licence data,
+`SLIC` and DMI serials are included in full at the owner's explicit request,
+knowing they are now public. `LICENSE` (GPL-2.0) does not cover any file
+under `hwdump/`, `analysis/` or `autoport-logs/`.
 
 ## Provenance
 

@@ -1,0 +1,4 @@
+mtd0: name=intel-spi size=2097152 type=nor flags=0xc00
+mtd1: name=BIOS size=2097152 type=nor flags=0x800
+mtd2: name=intel-spi-chip1 size=4194304 type=nor flags=0xc00
+mtd3: name=BIOS1 size=4194304 type=nor flags=0xc00
